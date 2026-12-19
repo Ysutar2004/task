@@ -6,7 +6,7 @@ public class Parentex {
 	String typeofamimal;
 
 	void hunt() {
-		System.out.println("hunting another animal");
+		System.out.println("hunting another animal in forest ");
 	}
 
 	void walking() {
